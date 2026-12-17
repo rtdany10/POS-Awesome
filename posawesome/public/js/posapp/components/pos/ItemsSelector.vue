@@ -384,7 +384,7 @@ export default {
       if (this.search.length >= item_code_length && this.barcode_search_type != "OTHER") {
         let plu_code = parseInt(this.search.substr(2, item_code_length));
         if (plu_code >= 1000 && new_item.plu_code == plu_code) {
-          new_item.qty = this.search.substr((2 + item_code_length), 5)/1000;
+          new_item.qty = this.first_search.substr((2 + item_code_length), 5)/1000;
           new_item.uom = new_item.stock_uom;
           match = true;
         }
